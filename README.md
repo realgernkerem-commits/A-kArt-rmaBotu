@@ -1,0 +1,2 @@
+# A-kArt-rmaBotu
+açıkartırma
