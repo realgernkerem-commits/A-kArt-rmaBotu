@@ -1,2 +1,2 @@
-# A-kArt-rmaBotu
-açıkartırma
+# **Açık Artırma Botu!!**
+açık artırma
